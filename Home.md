@@ -3,14 +3,14 @@
 ***  
 
 ## Table of Contents
-[1 DOCUMENT DETAILS](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)    
-&emsp;1.1 [Document History]((https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details))     
-&emsp;1.2 [Definition, Acronyms and Abbreviations]((https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details))    
-2 [INTRODUCTION]((https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details))     
-3 [BMS SYSTEM SETUP]((https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details))     
-&emsp;3.1 [SOFTWARE SETUP]((https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details))     
-&emsp;3.2 [HARDWARE SETUP]((https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details))     
-4 [REFERENCES]((https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details))     
+[1. DOCUMENT DETAILS](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)    
+&emsp;1.1 [Document History](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)     
+&emsp;1.2 [Definition, Acronyms and Abbreviations](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)    
+[2. INTRODUCTION](https://github.com/ArrowElectronics/BCMU/wiki/#2-introduction)     
+[3. BMS SYSTEM SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)     
+&emsp;3.1 [SOFTWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)     
+&emsp;3.2 [HARDWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)     
+[4. REFERENCES](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)     
 
   
 ***
