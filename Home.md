@@ -4,8 +4,8 @@
 
 ## Table of Contents
 [1. DOCUMENT DETAILS](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)    
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1 Document History](https://github.com/ArrowElectronics/BCMU/wiki#11-document-history)     
-&nbsp;&nbsp;&nbsp;&nbsp;[1.2 Definition, Acronyms and Abbreviations](https://github.com/ArrowElectronics/BCMU/wiki#12-definition-acronyms-and-abbreviations)    
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1 Document History](https://github.com/ArrowElectronics/BCMU/Wiki#11-document-history)     
+&nbsp;&nbsp;&nbsp;&nbsp;[1.2 Definition, Acronyms and Abbreviations](https://github.com/ArrowElectronics/BCMU/Wiki#12-definition-acronyms-and-abbreviations)    
 [2. INTRODUCTION](https://github.com/ArrowElectronics/BCMU/wiki/#2-introduction)     
 [3. BMS SYSTEM SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#3-bms-system-setup)     
 &nbsp;&nbsp;&nbsp;&nbsp;[3.1 SOFTWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#31-software-setup)     
