@@ -39,4 +39,42 @@ Table 5: Reference links
 ***
 
 ## 1. Document Details
-### &emsp; 1.1	Document History
+### &emsp; 1.1	Document History     
+
+| **Version** ||  **Author**  ||  **Reviewer**  |  **Approver**  |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+|| **Name** | **Date(DD-MM-YYYY)** | **Name** | **Date(DD-MM-YYYY)** | **Name** | **Date(DD-MM-YYYY)** |    
+
+| **Version** | **Author** |
+| :--- | :--- |
+|||
+
+
+
+
+     
+
+| **Version** | **Author** |
+| :--- | :--- |
+| ADI	| Analog Devices Inc |  
+| API	| Application Processing Interface |  
+| BLE	| Blue Tooth Low Energy |  
+| BSP 	| Board Support Package |  
+| DFU	| Device Firmware Upgrade |  
+| DCB	| Device Configuration Block |  
+| DCFG	| Device Configuration |  
+| ECG	| Electrocardiogram |  
+| EDA	| Electro Dermal Activity |  
+| FW	| Firmware |  
+| LCD	| Liquid Crystal Display |  
+| LCFG	| Library Configuration |  
+| LT	| Low Touch |  
+| M2M2	| Machine to Machine Version2 |  
+| NUS	| Nordic UART Service |  
+| OTA	| Over The Air |  
+| PPG	| Photo Plethysmography |  
+| USB	| Universal Synchronous Bus |  
+| UX	| User Experience |  
+| AWT	| Applications Wavetool |  
+
+
