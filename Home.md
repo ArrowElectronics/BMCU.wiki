@@ -2,72 +2,18 @@
 
 ***  
 
-## Table of Contents
-[1. DOCUMENT DETAILS](https://github.com/ArrowElectronics/BCMU/wiki/#1-document-details)    
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1 DOCUMENT HISTORY](https://github.com/ArrowElectronics/BCMU/wiki#11-document-history)     
-&nbsp;&nbsp;&nbsp;&nbsp;[1.2 Definition, Acronyms and Abbreviations](https://github.com/ArrowElectronics/BCMU/Wiki#12-definition-acronyms-and-abbreviations)    
-[2. INTRODUCTION](https://github.com/ArrowElectronics/BCMU/wiki/#2-introduction)     
-[3. BMS SYSTEM SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#3-bms-system-setup)     
-&nbsp;&nbsp;&nbsp;&nbsp;[3.1 SOFTWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#31-software-setup)     
-&nbsp;&nbsp;&nbsp;&nbsp;[3.2 HARDWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#32-hardware-setup)     
-[4. REFERENCES](https://github.com/ArrowElectronics/BCMU/wiki/#4-references)     
+## Table of Contents   
+[1. INTRODUCTION](https://github.com/ArrowElectronics/BCMU/wiki/#1-introduction)     
+[2. BMS SYSTEM SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#2-bms-system-setup)     
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1 SOFTWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#31-software-setup)     
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2 HARDWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#32-hardware-setup)     
+[3. REFERENCES](https://github.com/ArrowElectronics/BCMU/wiki/#3-references)     
 
   
 ***
 
-***
-## Figures
 
-Figure 1: BMS Master Unit    
-Figure 2: EVAL-ADBMS1818 Slave    
-Figure 3: BMS Master Block Diagram    
-Figure 4: BMS Master GUI    
-Figure 5: GUI - PC/Host Configuration Tab    
-Figure 6: GUI - Board Tab    
-
-***
-
-***
-## Tables
-
-Table 1: Document History    
-Table 2: Definition, Acronyms and Abbreviations    
-Table 3: BMS Master System Software Components    
-Table 4: BMS Master System Hardware Components    
-Table 5: Reference links    
-
-***
-
-## 1. Document Details
-### &emsp; 1.1	Document History     
-
-| **Version** |  **Author**  |  **Reviewer**  |  **Approver**  |
-| :--- | :--- | :--- | :--- |
-|  Draft 0.1  |  Srikanth Reddy Ramidi[23-March-2022]  | Tejendra Joshi[30-March-2022] |  |    
-
-| **Version** | **Description Of Changes** |
-| :--- | :--- |
-| Draft 0.1 | Newly Created |
-  
-_**Table 1. Document History**_    
-     
-### &emsp; 1.2	Definition, Acronyms and Abbreviations     
-
-| **Definition/Acronym/Abbreviation** | **Description** |
-| :--- | :--- |
-| BMS 	| Battery Management System |  
-| GPIO	| General Purpose input/output |  
-| I2C	| Inter-Integrated Circuit |  
-| UART 	| Universal Asynchronous Receiver-Transmitter |  
-| SPI	| Serial Peripheral Interface |  
-| USB	| Universal Serial Bus |  
-| CAN	| Controlled Area Network |  
-| PC	| Personal Computer |
-  
-_**Table 2.   Definition, Acronyms and Abbreviations**_    
-     
-
-## 2. INTRODUCTION  
+## 1. INTRODUCTION  
 
 The main function of a BMS is to keep the different cells of the battery pack inside their safe operating area. The ADBMS1818 solution described in this application note features the ADBMS1818, an Analog Devices, Inc., cell monitoring IC.    
 
@@ -79,7 +25,7 @@ _**Figure 1. BMS Master Unit**_
   ![Figure 2. BMS Master Unit](https://user-images.githubusercontent.com/90184840/169691586-4f9f2e9b-dc47-473b-89bf-e5cdb8165bd1.png)   
 _**Figure 2. EVAL-ADBMS1818 Slave**_    
 
-## 3. BMS SYSTEM SETUP
+## 2. BMS SYSTEM SETUP
 
 This section describes the evaluation of the ADBMS1818 platform and lists the required steps for both hardware and software setup.
 
@@ -88,7 +34,7 @@ Figure 3: BMS Master Block Diagram shows the main elements and interconnections 
   ![Figure 3. BMS Master Block Diagram](https://user-images.githubusercontent.com/90184840/169691638-34f5e0f9-e5c1-4f07-8ecd-1ad8d082f94e.png)     
 _**Figure 3. BMS Master Block Diagram**_    
      
-### &emsp; 3.1 SOFTWARE SETUP     
+### &emsp; 2.1 SOFTWARE SETUP     
 
   The software, documentation, and workspace required for software setup and use are all open source and free to download (see the References section).
 
@@ -100,7 +46,7 @@ _**Figure 3. BMS Master Block Diagram**_
 | Integrated Development Environment	| Eclipse | This component is used for compiling the whole project consisting of C/C++ files |  
 
   
-_**Table 3.   BMS Master System Software Components**_    
+_**Table 1.   BMS Master System Software Components**_    
      
 Installation of Eclipse IDE.         
 * Download & install ARM Cortex Toolchain from “[ARMCortexToolchain.exe](https://www.maximintegrated.com/en/design/software-description.html/swpart=SFW0001500A) ” and the version is 1.2.0 or above.     
@@ -130,7 +76,7 @@ For building the project, follow the steps mentioned below.
 ![Figure 4. BMS Master GUI](https://user-images.githubusercontent.com/90184840/169692916-ced00fb2-b249-44d7-942b-626715fcf047.png)     
 _**Figure 4. BMS Master GUI**_    
      
-### &emsp; 3.2 HARDWARE SETUP     
+### &emsp; 2.2 HARDWARE SETUP     
 
 This section focuses on the main elements that intercommunicate in the system. Check References  for the required hardware.     
 
@@ -141,7 +87,7 @@ This section focuses on the main elements that intercommunicate in the system. C
 | JTAG Debugger	| Olimex | ARM-USB-TINY-H |  
 | Battery Simulator Board | Analog Devices	| DC2472A |
   
-_**Table 4.   BMS Master System Hardware Components**_    
+_**Table 2.   BMS Master System Hardware Components**_    
 
 **BMS Master:**
 
@@ -186,7 +132,7 @@ _**Figure 5. GUI - PC/Host Configuration Tab**_
 ![Figure 6. GUI - Board Tab](https://user-images.githubusercontent.com/90184840/169693330-c0eafe81-1481-4239-9b1b-deb00d2b636d.png)     
 _**Figure 6. GUI - Board Tab**_    
 
-## 4. REFERENCES  
+## 3. REFERENCES  
      
 | **No.** | **Document** | **Path** |
 | :--- | :--- | :--- |
@@ -196,7 +142,7 @@ _**Figure 6. GUI - Board Tab**_
 | 4. | GUI Application: 	| [https://analog-my.sharepoint.com/:f:/r/personal/amina_bahri_analog_com/Documents/Energy%20BU/BMS/Project_with_ARROW/EIC_Arrow_ADI%20BMS%20Master/Software/Release%201.2?csf=1&web=1&e=Ung23h](https://analog-my.sharepoint.com/:f:/r/personal/amina_bahri_analog_com/Documents/Energy%20BU/BMS/Project_with_ARROW/EIC_Arrow_ADI%20BMS%20Master/Software/Release%201.2?csf=1&web=1&e=Ung23h) |  
 | 5. | BMS Master Schematics: | [https://analog-my.sharepoint.com/:f:/r/personal/amina_bahri_analog_com/Documents/Energy%20BU/BMS/Project_with_ARROW/EIC_Arrow_ADI%20BMS%20Master/Software/Release%201.2?csf=1&web=1&e=Ung23h](https://analog-my.sharepoint.com/:f:/r/personal/amina_bahri_analog_com/Documents/Energy%20BU/BMS/Project_with_ARROW/EIC_Arrow_ADI%20BMS%20Master/Software/Release%201.2?csf=1&web=1&e=Ung23h) |
   
-_**Table 5.   Reference links**_    
+_**Table 3.   Reference links**_    
 
      
 
