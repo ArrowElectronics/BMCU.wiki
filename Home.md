@@ -41,9 +41,9 @@ Table 5: Reference links
 ## 1. Document Details
 ### &emsp; 1.1	Document History     
 
-| **Version** ||  **Author**  ||  **Reviewer**  |  **Approver**  |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|| **Name** | **Date(DD-MM-YYYY)** | **Name** | **Date(DD-MM-YYYY)** | **Name** | **Date(DD-MM-YYYY)** |    
+| **Version** |  **Author**  |  **Reviewer**  |  **Approver**  |
+| :--- | :--- | :--- | :--- |
+|  **Draft 0.1**  |  **Srikanth Reddy Ramidi[23-March-2022]**  | **Tejendra Joshi[30-March-2022]** |  ****  |    
 
 | **Version** | **Description Of Changes** |
 | :--- | :--- |
