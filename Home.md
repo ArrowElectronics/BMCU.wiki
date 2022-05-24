@@ -141,7 +141,7 @@ _**Figure 6. GUI - Board Tab**_
 | 2. | GUI Application Code | [https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI](https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI) |  
 | 3. | GUI User Guide:  | [https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf](https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf) |  
 | 4. | GUI Application(windows executable): 	| [https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe](https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe) |  
-| 5. | BMS Master Schematics: | [https://analog-my.sharepoint.com/:f:/r/personal/amina_bahri_analog_com/Documents/Energy%20BU/BMS/Project_with_ARROW/EIC_Arrow_ADI%20BMS%20Master/Software/Release%201.2?csf=1&web=1&e=Ung23h](https://analog-my.sharepoint.com/:f:/r/personal/amina_bahri_analog_com/Documents/Energy%20BU/BMS/Project_with_ARROW/EIC_Arrow_ADI%20BMS%20Master/Software/Release%201.2?csf=1&web=1&e=Ung23h) |
+| 5. | BMS Master Schematics: | [https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/dummy_schematic.pdf](https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/dummy_schematic.pdf) |
   
 _**Table 3.   Reference links**_    
 
