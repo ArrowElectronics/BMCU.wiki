@@ -5,8 +5,9 @@
 ## Table of Contents   
 [1. INTRODUCTION](https://github.com/ArrowElectronics/BCMU/wiki/#1-introduction)     
 [2. BMS SYSTEM SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#2-bms-system-setup)     
-&nbsp;&nbsp;&nbsp;&nbsp;[2.1 SOFTWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#31-software-setup)     
-&nbsp;&nbsp;&nbsp;&nbsp;[2.2 HARDWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#32-hardware-setup)     
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1 HARDWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#21-hardware-setup)     
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2 SOFTWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#22-software-setup)     
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3 TEST SETUP AND EVALUTION RESULTS](https://github.com/ArrowElectronics/BCMU/wiki#23-test-setup-and-evalution-results)     
 [3. REFERENCES](https://github.com/ArrowElectronics/BCMU/wiki/#3-references)     
 
   
@@ -34,49 +35,7 @@ Figure 3: BMS Master Block Diagram shows the main elements and interconnections 
   ![Figure 3. BMS Master Block Diagram](https://user-images.githubusercontent.com/90184840/169691638-34f5e0f9-e5c1-4f07-8ecd-1ad8d082f94e.png)     
 _**Figure 3. BMS Master Block Diagram**_    
      
-### &emsp; 2.1 SOFTWARE SETUP     
-
-  The software, documentation, and workspace required for software setup and use are all open source and free to download (see the References section).
-
-  C-code files must be compiled to generate the firmware (the binary file) with which the microcontroller max32626 on ADI BMS Master board is flashed.     
-
-| **BMS Master Software** | **Name** | **Function** |
-| :--- | :--- | :--- |
-| Maxim’s Software Toolchain 	| ARMCortexToolchain | This tool chain install’s maxim’s Eclipse IDE with required plugins |  
-| Integrated Development Environment	| Eclipse | This component is used for compiling the whole project consisting of C/C++ files |  
-
-  
-_**Table 1.   BMS Master System Software Components**_    
-     
-Installation of Eclipse IDE.         
-* Download & install ARM Cortex Toolchain from “[ARMCortexToolchain.exe](https://www.maximintegrated.com/en/design/software-description.html/swpart=SFW0001500A) ” and the version is 1.2.0 or above.     
-* Run the above downloaded ARM Cortex Toolchain.     
-* While installing it will ask to select the plugins. select all. It consists of Eclipse CDT, GNU Tools etc.., which are required for the project.     
-* After Installation is done, in the installed folder under Maxim directory eclipse bat script will be available, run that script for using eclipse IDE.     
-
-
-  
-For building the project, follow the steps mentioned below.
-
-* Download the BMS Firmware and extract the zip file.     
-* Run Eclipse IDE.     
-* Create a folder for workspace and select it as workspace location in Eclipse IDE.     
-* Import the extracted project.     
-* Add a run configuration in Eclipse IDE with required details such as **elf** location(“**build\BMS_Master.elf**”) in C/C++ application field of Main tab, set the executable field with “**openocd**”, config options with “**-s ${env_var:TOOLCHAIN_PATH}/share/openocd/scripts -f interface/ftdi/olimex-arm-usb-tiny-h.cfg -f target/MAX32625.cfg**” of Debugger tab.     
-* Run the project on IDE.     
-* After running the project, the BMS board has successfully programmed. It can be verified by manually examining “Status LED” on BMS board.     
-
-**Running GUI:**
-
-* Download BMS Master GUI zip and extract it.     
-* Open the extracted BMS Master GUI folder and over there open the application named ADI_BMS_Master     
-* After opening in the PC/Host configuration Tab set the required configuration data like OV, UV thresholds, COM port, baud rate, number of boards.     
-* Check the GUI user guide for detailed information, check References for link     
-
-![Figure 4. BMS Master GUI](https://user-images.githubusercontent.com/90184840/169692916-ced00fb2-b249-44d7-942b-626715fcf047.png)     
-_**Figure 4. BMS Master GUI**_    
-     
-### &emsp; 2.2 HARDWARE SETUP     
+### &emsp; 2.1 HARDWARE SETUP     
 
 This section focuses on the main elements that intercommunicate in the system. Check References  for the required hardware.     
 
@@ -115,12 +74,54 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
 **Using the DC2472A 18-Cell Simulator Demo Board:**     
 
  The DC2472A USB powered board provides a simple battery stack simulator and can be used to mimic up to 18 cells connected in series. The number of output rails (cells) can be reduced and adjusted using the jumpers. This board simulates 1V5 and 4V2 per cell, which is suitable for several battery chemistries     
+ 
+ Make connections of the BMS Master boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMS Master Block Diagram    
+     
+### &emsp; 2.2 SOFTWARE SETUP     
+
+  The software, documentation, and workspace required for software setup and use are all open source and free to download (see the References section).
+
+  C-code files must be compiled to generate the firmware (the binary file) with which the microcontroller max32626 on ADI BMS Master board is flashed.     
+
+| **BMS Master Software** | **Name** | **Function** |
+| :--- | :--- | :--- |
+| Maxim’s Software Toolchain 	| ARMCortexToolchain | This tool chain install’s maxim’s Eclipse IDE with required plugins |  
+| Integrated Development Environment	| Eclipse | This component is used for compiling the whole project consisting of C/C++ files |  
+
+  
+_**Table 1.   BMS Master System Software Components**_    
+     
+Installation of Eclipse IDE.         
+* Download & install ARM Cortex Toolchain from “[ARMCortexToolchain.exe](https://www.maximintegrated.com/en/design/software-description.html/swpart=SFW0001500A) ” and the version is 1.2.0 or above.     
+* Run the above downloaded ARM Cortex Toolchain.     
+* While installing it will ask to select the plugins. select all. It consists of Eclipse CDT, GNU Tools etc.., which are required for the project.     
+* After Installation is done, in the installed folder under Maxim directory eclipse bat script will be available, run that script for using eclipse IDE.     
 
 
+  
+For building the project, follow the steps mentioned below.
 
-**Test Setup and Evaluation Results:**     
+* Download the BMS Firmware (see the Reference Section).     
+* Run Eclipse IDE.     
+* Create a folder for workspace and select it as workspace location in Eclipse IDE.     
+* Import the extracted project.     
+* Add a run configuration in Eclipse IDE with required details such as **elf** location(“**build\BMS_Master.elf**”) in C/C++ application field of Main tab, set the executable field with “**openocd**”, config options with “**-s ${env_var:TOOLCHAIN_PATH}/share/openocd/scripts -f interface/ftdi/olimex-arm-usb-tiny-h.cfg -f target/MAX32625.cfg**” of Debugger tab.     
+* Run the project on IDE.     
+* After running the project, the BMS board has successfully programmed. It can be verified by manually examining “Status LED” on BMS board.     
 
-Make connections of the BMS Master boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMS Master Block Diagram and then launch the GUI application and fill in the required details.     
+**Running GUI:**
+
+* Download BMS Master GUI Executable(see the Reference Section).     
+* Open the extracted BMS Master GUI Executable folder and over there open the application named ADI_BMS_Master     
+* After opening in the PC/Host configuration Tab set the required configuration data like OV, UV thresholds, COM port, baud rate, number of boards.     
+* Check the GUI user guide for detailed information, check References for link     
+
+![Figure 4. BMS Master GUI](https://user-images.githubusercontent.com/90184840/169692916-ced00fb2-b249-44d7-942b-626715fcf047.png)     
+_**Figure 4. BMS Master GUI**_    
+     
+### &emsp; 2.3 TEST SETUP AND EVALUTION RESULTS     
+
+ After making connections as per figure 3. launch the GUI application and fill in the required details.     
 
 After having started the GUI with configuration data, In first tab(PC/Host Configuration) stack voltage vs time graphs as plotted for each board as shown in Figure 5: GUI - PC/Host Configuration Tab     
 
@@ -139,7 +140,7 @@ _**Figure 6. GUI - Board Tab**_
 | 1. | Firmware Code | [https://github.com/ArrowElectronics/BCMU/tree/Development/Source/BMS_Master](https://github.com/ArrowElectronics/BCMU/tree/Development/Source/BMS_Master) |
 | 2. | GUI Application Code | [https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI](https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI) |  
 | 3. | GUI User Guide:  | [https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf](https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf) |  
-| 4. | GUI Application: 	| [https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe](https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe) |  
+| 4. | GUI Application(windows executable): 	| [https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe](https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe) |  
 | 5. | BMS Master Schematics: | [https://analog-my.sharepoint.com/:f:/r/personal/amina_bahri_analog_com/Documents/Energy%20BU/BMS/Project_with_ARROW/EIC_Arrow_ADI%20BMS%20Master/Software/Release%201.2?csf=1&web=1&e=Ung23h](https://analog-my.sharepoint.com/:f:/r/personal/amina_bahri_analog_com/Documents/Energy%20BU/BMS/Project_with_ARROW/EIC_Arrow_ADI%20BMS%20Master/Software/Release%201.2?csf=1&web=1&e=Ung23h) |
   
 _**Table 3.   Reference links**_    
