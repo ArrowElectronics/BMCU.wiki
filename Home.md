@@ -23,7 +23,7 @@ This application note introduces the ABMS1818 multicell battery stack monitor an
   ![Figure 1. BMS Master Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_1_BMS_master_unit.jpg)   
 _**Figure 1. BMS Master Unit**_    
 
-  ![Figure 2. BMS Master Unit](https://user-images.githubusercontent.com/90184840/169691586-4f9f2e9b-dc47-473b-89bf-e5cdb8165bd1.png)   
+  ![Figure 2. BMS Master Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_2_EVAL_ADBMS1818_Slave.png)   
 _**Figure 2. EVAL-ADBMS1818 Slave**_    
 
 ## 2. BMS SYSTEM SETUP
@@ -32,7 +32,7 @@ This section describes the evaluation of the ADBMS1818 platform and lists the re
 
 Figure 3: BMS Master Block Diagram shows the main elements and interconnections of the BMS system. The implementation (the number of slave units, the size of the battery) depend on the user application and specifications.
   
-  ![Figure 3. BMS Master Block Diagram](https://user-images.githubusercontent.com/90184840/169691638-34f5e0f9-e5c1-4f07-8ecd-1ad8d082f94e.png)     
+  ![Figure 3. BMS Master Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_BMS_master_block_diagram.png)     
 _**Figure 3. BMS Master Block Diagram**_    
      
 ### &emsp; 2.1 HARDWARE SETUP     
@@ -116,7 +116,7 @@ For building the project, follow the steps mentioned below.
 * After opening in the PC/Host configuration Tab set the required configuration data like OV, UV thresholds, COM port, baud rate, number of boards.     
 * Check the GUI user guide for detailed information, check References for link     
 
-![Figure 4. BMS Master GUI](https://user-images.githubusercontent.com/90184840/169692916-ced00fb2-b249-44d7-942b-626715fcf047.png)     
+![Figure 4. BMS Master GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_4_BMS_master_GUI.png)     
 _**Figure 4. BMS Master GUI**_    
      
 ### &emsp; 2.3 TEST SETUP AND EVALUTION RESULTS     
@@ -127,7 +127,7 @@ After having started the GUI with configuration data, In first tab(PC/Host Confi
 
 In board tabs, real time cell voltages, gpio voltages are filled. The graph is plotted for the selected cells as shown in Figure 6: GUI - Board Tab     
 
-![Figure 5. GUI - PC/Host Configuration Tab](https://user-images.githubusercontent.com/90184840/169693291-64d3b7b6-4347-4fe9-a377-b1d5b2394fb4.png)     
+![Figure 5. GUI - PC/Host Configuration Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_5_GUI_PC_Host_configuration_tab.png)     
 _**Figure 5. GUI - PC/Host Configuration Tab**_    
 
 ![Figure 6. GUI - Board Tab](https://user-images.githubusercontent.com/90184840/169693330-c0eafe81-1481-4239-9b1b-deb00d2b636d.png)     
