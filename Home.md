@@ -130,7 +130,7 @@ In board tabs, real time cell voltages, gpio voltages are filled. The graph is p
 ![Figure 5. GUI - PC/Host Configuration Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_5_GUI_PC_Host_configuration_tab.png)     
 _**Figure 5. GUI - PC/Host Configuration Tab**_    
 
-![Figure 6. GUI - Board Tab](https://user-images.githubusercontent.com/90184840/169693330-c0eafe81-1481-4239-9b1b-deb00d2b636d.png)     
+![Figure 6. GUI - Board Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_6_GUI_board_tab.png)     
 _**Figure 6. GUI - Board Tab**_    
 
 ## 3. REFERENCES  
