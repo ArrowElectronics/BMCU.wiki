@@ -20,7 +20,7 @@ The main function of a BMS is to keep the different cells of the battery pack in
 
 This application note introduces the ABMS1818 multicell battery stack monitor and the evaluation platform, which consists of the BMS master unit (see Figure 1: BMS Master Unit) and the ADBMS1818 slave unit (see Figure 2: EVAL-ADBMS1818 Slave). This application note also describes the system setup from a hardware and software perspective. Refer to the ADBMS1818 data sheet and the master unit documentation linked in the References section while using this application note.     
 
-  ![Figure 1. BMS Master Unit](https://user-images.githubusercontent.com/90184840/169691513-abb619f0-cb0f-4864-9d40-443d0f0cc18f.png)   
+  ![Figure 1. BMS Master Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_1_BMS_master_unit.jpg)   
 _**Figure 1. BMS Master Unit**_    
 
   ![Figure 2. BMS Master Unit](https://user-images.githubusercontent.com/90184840/169691586-4f9f2e9b-dc47-473b-89bf-e5cdb8165bd1.png)   
