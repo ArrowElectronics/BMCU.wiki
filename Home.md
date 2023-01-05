@@ -103,13 +103,13 @@ _**Duraclick-Ethernet Cable Details**_
 
   C-code files must be compiled to generate the firmware (the binary file) with which the microcontroller max32626 on ADI BMCU Board is flashed.     
 
-| **BMCU Board Software** | **Name** | **Function** |
+| **BMCU Software** | **Name** | **Function** |
 | :--- | :--- | :--- |
 | Maxim’s Software Toolchain 	| ARMCortexToolchain | This tool chain install’s maxim’s Eclipse IDE with required plugins |  
 | Integrated Development Environment	| Eclipse | This component is used for compiling the whole project consisting of C/C++ files |  
 
   
-_**Table 1.   BMCU Board System Software Components**_    
+_**Table 1.   BMCU System Software Components**_    
      
 Installation of Eclipse IDE.         
 * Download & install ARM Cortex Toolchain from “[ARMCortexToolchain.exe](https://www.maximintegrated.com/en/design/software-description.html/swpart=SFW0001500A) ” and the version is 1.2.0 or above.     
