@@ -88,7 +88,7 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
     * Insert the crimped cables in the Duraclik Connector # 5023510200
     * Join the ethernet cable and duraclik cable with solder.            
 
-    This cable is use to connect and communicate ADBMS1818 board with BMCU board.
+    This cable is used to connect and communicate ADBMS1818 board with BMCU board.
 
 3) JTAG :   JTAG Debugger and programmer is used for flashing the firmware on to the board through a 10-pin connector.       
      
