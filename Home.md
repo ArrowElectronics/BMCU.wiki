@@ -30,14 +30,14 @@ _**Figure 2. EVAL-ADBMS1818 Slave**_
 
 This section describes the evaluation of the ADBMS1818 platform and lists the required steps for both hardware and software setup.
 
-Figure 3: BMCU Board Block Diagram shows the main elements and interconnections of the BMS system. The implementation (the number of slave units, the size of the battery) depend on the user application and specifications.
+Figure 3: BMCU Block Diagram shows the main elements and interconnections of the BMS system. The implementation (the number of slave units, the size of the battery) depend on the user application and specifications.
   
-  ![Figure 3. BMCU Board Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_BMS_master_block_diagram.png)     
-_**Figure 3. BMCU Board Block Diagram**_    
+  ![Figure 3. BMCU Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_BMS_master_block_diagram.png)     
+_**Figure 3. BMCU Block Diagram**_    
      
 ### &emsp; 2.1 HARDWARE SETUP     
 
-This section focuses on the main elements that intercommunicate in the system. Check References  for the required hardware.     
+This section focuses on the main elements that intercommunicate in the system. Check References for the required hardware.     
 
 | **Equipment** | **Manufacturer** | **Part Number / Description** |
 | :--- | :--- | :--- |
