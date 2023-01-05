@@ -74,7 +74,7 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
 
  The DC2472A USB powered board provides a simple battery stack simulator and can be used to mimic up to 18 cells connected in series. The number of output rails (cells) can be reduced and adjusted using the jumpers. This board simulates 1V5 and 4V2 per cell, which is suitable for several battery chemistries     
  
- Make connections of the BMCU Boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMCU Board Block Diagram.     
+ Make connections of the BMCU boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMCU Block Diagram.     
 
 **Cable connections:**      
 
