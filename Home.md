@@ -20,7 +20,7 @@ The main function of a BMS is to keep the different cells of the battery pack in
 
 This application note introduces the ABMS1818 multicell battery stack monitor and the evaluation platform, which consists of the BMCU Board unit (see Figure 1: BMCU Board Unit) and the ADBMS1818 slave unit (see Figure 2: EVAL-ADBMS1818 Slave). This application note also describes the system setup from a hardware and software perspective. Refer to the ADBMS1818 data sheet and the master unit documentation linked in the References section while using this application note.     
 
-  ![Figure 1. BMCU Board Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_1_BMS_master_unit.jpg)   
+  ![Figure 1. BMCU Board Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_1_BMCU_Board_Unit.jpg)   
 _**Figure 1. BMCU Board Unit**_    
 
   ![Figure 2. BMCU Board Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_2_EVAL_ADBMS1818_Slave.png)   
@@ -32,7 +32,7 @@ This section describes the evaluation of the ADBMS1818 platform and lists the re
 
 Figure 3: BMCU Block Diagram shows the main elements and interconnections of the BMS system. The implementation (the number of slave units, the size of the battery) depend on the user application and specifications.
   
-  ![Figure 3. BMCU Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_BMS_master_block_diagram.png)     
+  ![Figure 3. BMCU Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_BMCU_Block_Diagram.png)     
 _**Figure 3. BMCU Block Diagram**_    
      
 ### &emsp; 2.1 HARDWARE SETUP     
@@ -150,7 +150,7 @@ For debugging the project, follow the steps mentioned below:
 * After opening in the PC/Host configuration Tab set the required configuration data like OV, UV thresholds, COM port, baud rate, number of boards.     
 * Check the GUI user guide for detailed information, check References for link     
 
-![Figure 4. BMCU Board GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_4_BMS_master_GUI.png)     
+![Figure 4. BMCU Board GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_4_BMCU_Board_GUI.png)     
 _**Figure 4. BMCU Board GUI**_    
      
 ### &emsp; 2.3 TEST SETUP AND EVALUTION RESULTS     
