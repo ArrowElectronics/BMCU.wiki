@@ -47,7 +47,7 @@ This section focuses on the main elements that intercommunicate in the system. C
 | Battery Simulator Board | Analog Devices	| DC2472A |
 | USB Cable | Generic	| USB 2.0 Type-C to Type-A Male |
 | Duraclik-Ethernet cable | Custom Make	| 2 x Custom cables [For more details refer Section 2.1 Cable connections] |
-| RJ45 Ethernet | Generic	| 2 x RJ45 Ethernet Patch Internet Cable |
+| RJ45 Ethernet | Generic	| RJ45 Ethernet Patch Internet Cable |
   
 _**Table 2.   BMCU Board System Hardware Components**_    
 
