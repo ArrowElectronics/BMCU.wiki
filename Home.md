@@ -82,7 +82,7 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
    E.g.: https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYKQM/ref=sr_1_3?keywords=usb+type+c+2.0&qid=1672736825&sprefix=usb+type+c+2.0%2Caps%2C383&sr=8-3
 
 
-2) DuraClik Cable : This is a custom made duraclik to ethernet which can be assambled as per below instructions:
+2) DuraClik Cable: This is a custom made duraclik to ethernet which can be assambled as per below instructions:
   
   ![Duraclick-Ethernet Cable Details](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Duraclick-Ethernet_Cable_Details.png)     
 _**Duraclick-Ethernet Cable Details**_    
@@ -95,7 +95,7 @@ _**Duraclick-Ethernet Cable Details**_
 
    This cable is used to connect and communicate ADBMS1818 board with BMCU board.
 
-3) JTAG : JTAG Debugger and programmer is used for flashing the firmware on to the board through a 10-pin connector.       
+3) JTAG: JTAG Debugger and programmer is used for flashing the firmware on to the board through a 10-pin connector.       
      
 ### &emsp; 2.2 SOFTWARE SETUP     
 
