@@ -49,7 +49,7 @@ This section focuses on the main elements that intercommunicate in the system. C
 | Duraclik-Ethernet cable | Custom Make	| 2 x Custom cables [For more details refer Section 2.1 Cable connections] |
 | RJ45 Ethernet | Generic	| RJ45 Ethernet Patch Internet Cable |
   
-_**Table 2.   BMCU Board System Hardware Components**_    
+_**Table 2.   BMCU System Hardware Components**_    
 
 **BMCU Board:**
 
