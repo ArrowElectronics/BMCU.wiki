@@ -79,7 +79,7 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
 **Cable connections:**      
 
  1) USB Cable: This is a generic USB 2.0 Type-C to Type-A Male cable used to connect and power the BMCU board from Host PC.
-   ex: https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYKQM/ref=sr_1_3?keywords=usb+type+c+2.0&qid=1672736825&sprefix=usb+type+c+2.0%2Caps%2C383&sr=8-3
+   E.g.: https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYKQM/ref=sr_1_3?keywords=usb+type+c+2.0&qid=1672736825&sprefix=usb+type+c+2.0%2Caps%2C383&sr=8-3
 
 
 2) DuraClik Cable : This is a custom made duraclik to ethernet which can be assambled as per below instructions:
@@ -90,7 +90,7 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
 
     This cable is used to connect and communicate ADBMS1818 board with BMCU board.
 
-3) JTAG :   JTAG Debugger and programmer is used for flashing the firmware on to the board through a 10-pin connector.       
+3) JTAG : JTAG Debugger and programmer is used for flashing the firmware on to the board through a 10-pin connector.       
      
 ### &emsp; 2.2 SOFTWARE SETUP     
 
