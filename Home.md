@@ -46,7 +46,7 @@ This section focuses on the main elements that intercommunicate in the system. C
 | JTAG Debugger	| Maxim Integrated | MAX32625PICO# |  
 | Battery Simulator Board | Analog Devices	| DC2472A |
 | USB Cable | Generic	| USB 2.0 Type-C to Type-A Male |
-| Duraclik-Ethernet cable | Custom Make	| 2 x Custom cables as per figure XXX |
+| Duraclik-Ethernet cable | Custom Make	| 2 x Custom cables [For more details refer Section 2.1 Cable connections] |
 | RJ45 Ethernet | Generic	| 2 x RJ45 Ethernet Patch Internet Cable |
   
 _**Table 2.   BMCU Board System Hardware Components**_    
@@ -76,19 +76,19 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
  
  Make connections of the BMCU Boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMCU Board Block Diagram.     
 
-**Cable connections:**     
+**Cable connections: **     
 
- 1) USB Cable : This is a generic USB 2.0 Type-C to Type-A Male cable used to connect and power the BMCU board from Host PC.
+ 1) USB Cable: This is a generic USB 2.0 Type-C to Type-A Male cable used to connect and power the BMCU board from Host PC.
 ex:https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYKQM/ref=sr_1_3?keywords=usb+type+c+2.0&qid=1672736825&sprefix=usb+type+c+2.0%2Caps%2C383&sr=8-3
 
 
 2) DuraClik Cable : This is a custom made duraclik to ethernet which can be assambled as per below instructions:
-1. Cut One Ethernet Cable (from EVAL-ADBMS1818) in two equal parts
-2. Cut two # 797581009 crimped cables into half
-3. Insert the crimped cables in the Duraclik Connector # 5023510200
-4. Join the ethernet cable and duraclik cable with solder.            
+    * Cut One Ethernet Cable (from EVAL-ADBMS1818) in two equal parts
+    * Cut two # 797581009 crimped cables into half
+    * Insert the crimped cables in the Duraclik Connector # 5023510200
+    * Join the ethernet cable and duraclik cable with solder.            
 
-This cable is use to connect and communicate ADBMS1818 board with BMCU board.
+    This cable is use to connect and communicate ADBMS1818 board with BMCU board.
 
 3) JTAG :   JTAG Debugger and programmer is used for flashing the firmware on to the board through a 10-pin connector.       
      
