@@ -107,10 +107,24 @@ For building the project, follow the steps mentioned below.
 * Download the BMS Firmware (see the Reference Section).     
 * Run Eclipse IDE.     
 * Create a folder for workspace and select it as workspace location in Eclipse IDE.     
-* Import the extracted project.     
-* Add a run configuration in Eclipse IDE with required details such as **elf** location(“**build\BMS_Master.elf**”) in C/C++ application field of Main tab, set the executable field with “**openocd**”, config options with “**-s ${env_var:TOOLCHAIN_PATH}/share/openocd/scripts -f interface/ftdi/olimex-arm-usb-tiny-h.cfg -f target/MAX32625.cfg**” of Debugger tab.     
+* Import the extracted project.
+* Build the project     
+
+
+  
+For programming the BMCU board, follow the steps mentioned below:
+
+* Connect the JTAG debugger(MAX32625PICO#) betwwen 10Pin connector and Host through USB cable. This should map USB drive on the Host PC.
+* To program the executable onto the BMCU board, drag and drop the executable from "build\BMS_Master.elf" to MAX32625PICO# programmer folder/drive
+* After flashing the executable, “Status LED” on BMCU board will glow with a stedy green color.     
+
+
+  
+For debugging the project, follow the steps mentioned below:
+
+* Add a run configuration in Eclipse IDE with required details such as elf location(“build\BMS_Master.elf”) in C/C++ applicationfield of Main tab, set the executable field with “openocd”, config options with “-s ${env_var:TOOLCHAIN_PATH}/share/openocd/scripts -f interface/cmsis-dap.cfg -f target/MAX32625.cfg” of Debugger tab.     
 * Run the project on IDE.     
-* After running the project, the BMS board has successfully programmed. It can be verified by manually examining “Status LED” on BMS board.     
+* After running the project, “Status LED” on BMCU board will glow with a stedy green color.     
 
 **Running GUI:**
 
