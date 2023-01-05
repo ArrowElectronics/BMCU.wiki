@@ -76,7 +76,7 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
  
  Make connections of the BMCU Boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMCU Board Block Diagram.     
 
-**Cable connections: **     
+**Cable connections:**      
 
  1) USB Cable: This is a generic USB 2.0 Type-C to Type-A Male cable used to connect and power the BMCU board from Host PC.
 ex:https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYKQM/ref=sr_1_3?keywords=usb+type+c+2.0&qid=1672736825&sprefix=usb+type+c+2.0%2Caps%2C383&sr=8-3
