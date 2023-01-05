@@ -83,6 +83,11 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
 
 
 2) DuraClik Cable : This is a custom made duraclik to ethernet which can be assambled as per below instructions:
+  
+  ![Duraclick-Ethernet Cable Details](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Duraclick-Ethernet_Cable_Details.png)     
+_**Duraclick-Ethernet Cable Details**_    
+     
+
     * Cut One Ethernet Cable (from EVAL-ADBMS1818) in two equal parts
     * Cut two # 797581009 crimped cables into half
     * Insert the crimped cables in the Duraclik Connector # 5023510200
