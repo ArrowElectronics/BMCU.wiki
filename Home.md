@@ -18,22 +18,22 @@
 
 The main function of a BMS is to keep the different cells of the battery pack inside their safe operating area. The ADBMS1818 solution described in this application note features the ADBMS1818, an Analog Devices, Inc., cell monitoring IC.    
 
-This application note introduces the ABMS1818 multicell battery stack monitor and the evaluation platform, which consists of the BMS master unit (see Figure 1: BMS Master Unit) and the ADBMS1818 slave unit (see Figure 2: EVAL-ADBMS1818 Slave). This application note also describes the system setup from a hardware and software perspective. Refer to the ADBMS1818 data sheet and the master unit documentation linked in the References section while using this application note.     
+This application note introduces the ABMS1818 multicell battery stack monitor and the evaluation platform, which consists of the BMCU Board unit (see Figure 1: BMCU Board Unit) and the ADBMS1818 slave unit (see Figure 2: EVAL-ADBMS1818 Slave). This application note also describes the system setup from a hardware and software perspective. Refer to the ADBMS1818 data sheet and the master unit documentation linked in the References section while using this application note.     
 
-  ![Figure 1. BMS Master Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_1_BMS_master_unit.jpg)   
-_**Figure 1. BMS Master Unit**_    
+  ![Figure 1. BMCU Board Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_1_BMS_master_unit.jpg)   
+_**Figure 1. BMCU Board Unit**_    
 
-  ![Figure 2. BMS Master Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_2_EVAL_ADBMS1818_Slave.png)   
+  ![Figure 2. BMCU Board Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_2_EVAL_ADBMS1818_Slave.png)   
 _**Figure 2. EVAL-ADBMS1818 Slave**_    
 
 ## 2. BMS SYSTEM SETUP
 
 This section describes the evaluation of the ADBMS1818 platform and lists the required steps for both hardware and software setup.
 
-Figure 3: BMS Master Block Diagram shows the main elements and interconnections of the BMS system. The implementation (the number of slave units, the size of the battery) depend on the user application and specifications.
+Figure 3: BMCU Board Block Diagram shows the main elements and interconnections of the BMS system. The implementation (the number of slave units, the size of the battery) depend on the user application and specifications.
   
-  ![Figure 3. BMS Master Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_BMS_master_block_diagram.png)     
-_**Figure 3. BMS Master Block Diagram**_    
+  ![Figure 3. BMCU Board Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_BMS_master_block_diagram.png)     
+_**Figure 3. BMCU Board Block Diagram**_    
      
 ### &emsp; 2.1 HARDWARE SETUP     
 
@@ -41,7 +41,7 @@ This section focuses on the main elements that intercommunicate in the system. C
 
 | **Equipment** | **Manufacturer** | **Part Number / Description** |
 | :--- | :--- | :--- |
-| BMS Master 	| Analog Devices | ADI BMS Master |
+| BMCU Board 	| Analog Devices | ADI BMCU Board |
 | EVAL-ADBMS1818 Slave board 	| Analog Devices | EVAL-ADBMS1818Z |  
 | JTAG Debugger	| Maxim Integrated | MAX32625PICO# |  
 | Battery Simulator Board | Analog Devices	| DC2472A |
@@ -49,13 +49,13 @@ This section focuses on the main elements that intercommunicate in the system. C
 | Duraclik-Ethernet cable | Custom Make	| 2 x Custom cables as per figure XXX |
 | RJ45 Ethernet | Generic	| 2 x RJ45 Ethernet Patch Internet Cable |
   
-_**Table 2.   BMS Master System Hardware Components**_    
+_**Table 2.   BMCU Board System Hardware Components**_    
 
-**BMS Master:**
+**BMCU Board:**
 
-The BMS master unit is comprised of the following main components:
+The BMCU board unit is comprised of the following main components:
 
-* BMS Master consists of Microcontroller MAX32626ITK+ is present with ARM Cortex-M4 FPU Processor.     
+* BMCU board consists of Microcontroller MAX32626ITK+ is present with ARM Cortex-M4 FPU Processor.     
 * USB Interface is available on the board for communication as well as power supply source.     
 * 2 IsoSPI ports and 2 Standard SPI(FRC) are available for communication with EVAL-ADBMS1818 slaves    
 * Onboard EEPROM is provided, connected via I2C.     
@@ -78,21 +78,21 @@ The ADBMS1818 can be powered directly from the battery stack or from an isolated
 
  The DC2472A USB powered board provides a simple battery stack simulator and can be used to mimic up to 18 cells connected in series. The number of output rails (cells) can be reduced and adjusted using the jumpers. This board simulates 1V5 and 4V2 per cell, which is suitable for several battery chemistries     
  
- Make connections of the BMS Master boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMS Master Block Diagram.    
+ Make connections of the BMCU Boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMCU Board Block Diagram.    
      
 ### &emsp; 2.2 SOFTWARE SETUP     
 
   The software, documentation, and workspace required for software setup and use are all open source and free to download (see the References section).
 
-  C-code files must be compiled to generate the firmware (the binary file) with which the microcontroller max32626 on ADI BMS Master board is flashed.     
+  C-code files must be compiled to generate the firmware (the binary file) with which the microcontroller max32626 on ADI BMCU Board is flashed.     
 
-| **BMS Master Software** | **Name** | **Function** |
+| **BMCU Board Software** | **Name** | **Function** |
 | :--- | :--- | :--- |
 | Maxim’s Software Toolchain 	| ARMCortexToolchain | This tool chain install’s maxim’s Eclipse IDE with required plugins |  
 | Integrated Development Environment	| Eclipse | This component is used for compiling the whole project consisting of C/C++ files |  
 
   
-_**Table 1.   BMS Master System Software Components**_    
+_**Table 1.   BMCU Board System Software Components**_    
      
 Installation of Eclipse IDE.         
 * Download & install ARM Cortex Toolchain from “[ARMCortexToolchain.exe](https://www.maximintegrated.com/en/design/software-description.html/swpart=SFW0001500A) ” and the version is 1.2.0 or above.     
@@ -128,13 +128,13 @@ For debugging the project, follow the steps mentioned below:
 
 **Running GUI:**
 
-* Download BMS Master GUI Executable(see the Reference Section).     
-* Open the extracted BMS Master GUI Executable folder and over there open the application named ADI_BMS_Master     
+* Download BMCU Board GUI Executable(see the Reference Section).     
+* Open the extracted BMCU Board GUI Executable folder and over there open the application named ADI_BMS_Master     
 * After opening in the PC/Host configuration Tab set the required configuration data like OV, UV thresholds, COM port, baud rate, number of boards.     
 * Check the GUI user guide for detailed information, check References for link     
 
-![Figure 4. BMS Master GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_4_BMS_master_GUI.png)     
-_**Figure 4. BMS Master GUI**_    
+![Figure 4. BMCU Board GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_4_BMS_master_GUI.png)     
+_**Figure 4. BMCU Board GUI**_    
      
 ### &emsp; 2.3 TEST SETUP AND EVALUTION RESULTS     
 
@@ -158,7 +158,7 @@ _**Figure 6. GUI - Board Tab**_
 | 2. | GUI Application Code | [https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI](https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI) |  
 | 3. | GUI User Guide  | [https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf](https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf) |  
 | 4. | GUI Application(windows executable) 	| [https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe](https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe) |  
-| 5. | BMS Master Schematics | [https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/dummy_schematic.pdf](https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/dummy_schematic.pdf) |
+| 5. | BMCU Board Schematics | [https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/dummy_schematic.pdf](https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/dummy_schematic.pdf) |
   
 _**Table 3.   Reference links**_    
 
