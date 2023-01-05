@@ -39,12 +39,15 @@ _**Figure 3. BMS Master Block Diagram**_
 
 This section focuses on the main elements that intercommunicate in the system. Check References  for the required hardware.     
 
-| **Equipment** | **Manufacturer** | **Part Number** |
+| **Equipment** | **Manufacturer** | **Part Number / Description** |
 | :--- | :--- | :--- |
 | BMS Master 	| Analog Devices | ADI BMS Master |
 | EVAL-ADBMS1818 Slave board 	| Analog Devices | EVAL-ADBMS1818Z |  
-| JTAG Debugger	| Olimex | ARM-USB-TINY-H |  
+| JTAG Debugger	| Maxim Integrated | MAX32625PICO# |  
 | Battery Simulator Board | Analog Devices	| DC2472A |
+| USB Cable | Generic	| USB 2.0 Type-C to Type-A Male |
+| Duraclik-Ethernet cable | Custom Make	| 2 x Custom cables as per figure XXX |
+| RJ45 Ethernet | Generic	| 2 x RJ45 Ethernet Patch Internet Cable |
   
 _**Table 2.   BMS Master System Hardware Components**_    
 
