@@ -179,6 +179,8 @@ _**Figure 6. GUI - Board Tab**_
   
 _**Table 3.   Reference links**_    
 
+## 4. [Contact Us](mailto:gc.na.fpga_platform_support@arrow.com)  
+
      
 
 
