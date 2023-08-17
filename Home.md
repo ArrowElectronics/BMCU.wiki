@@ -83,29 +83,39 @@ The ADBMS1818 Slave Unit can be powered directly from the battery stack or from 
 **Using the DC2472A 18-Cell Simulus Board:**     
 
  The DC2472A 18-Cell Simulus Board is a simple battery stack simulator and can be used to mimic up to 18 cells connected in series. It is powered from a USB connection. The number of output rails (cells) can be reduced and adjusted using the jumpers. This board simulates 1.5 volts and 4.2 volts per cell, which is suitable for several battery chemistries.     
+
+**Evaluation Platform Setup:**          
  
  Make connections of the BMCU boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMCU Block Diagram.     
 
-**Cable connections:**      
+**Connect the following cables:**      
 
- 1) USB Cable: This is a generic USB 2.0 Type-C to Type-A Male cable used to connect and power the BMCU board from Host PC.    
+ 1) USB Type-C Cable: This is a generic USB 2.0 Type-C to Type-A Male cable used to connect and power the BMCU Board Unit from the Host PC.    
    E.g. https://www.amazon.com/AmazonBasics-Type-C-USB-Male-Cable/dp/B01GGKYKQM/ref=sr_1_3?keywords=usb+type+c+2.0&qid=1672736825&sprefix=usb+type+c+2.0%2Caps%2C383&sr=8-3
 
 
-2) DuraClik Cable: This is a custom made duraclik to ethernet which can be assambled as per below instructions:
+2) USB Type-Micro-B Cable: Used to connect and power each DC2472A 18-Cell Stimulus Board
+
+
+3) DuraClik Cable: This is a custom made DuraClik to ethernet which can be assembled as per below instructions:
   
   ![Duraclick-Ethernet Cable Details](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Duraclick-Ethernet_Cable_Details.png)     
-_**Duraclick-Ethernet Cable Details**_    
+_**DuraClik-Ethernet Cable Set Details**_     
+
+To connect and communicate between the BMCU Board Unit and two ADBMS1818 Slave Units, two DuraClik-Ethernet Cables are needed. ADBMS1818 Slave Units communicate between each other with normal Ethernet cables. If only one ADBMS1818 Slave Unit is used, there no requirement for a normal Ethernet cable. 
+   
+* 
      
 
-     * Cut One Ethernet Cable (from EVAL-ADBMS1818) in two equal parts
-     * Cut two # 797581009 crimped cables into half
-     * Insert the crimped cables in the Duraclik Connector # 5023510200
-     * Join the ethernet cable and duraclik cable with solder.            
+     * Cut One Ethernet Cable in two equal parts
+     * Cut two 797581009 crimped cables into half
+     * Insert crimped end of the 797581009 cable pieces into the DuraClik Connector 5023510200
+     * Strip the free ends of the Ethernet cable and 797581009 cable pieces
+     * Solder the Ethernet cable and DuraClik cable together.            
 
      This cable is used to connect and communicate ADBMS1818 board with BMCU board.
 
-3) JTAG: JTAG Debugger and programmer is used for flashing the firmware on to the board through a 10-pin connector.       
+4) JTAG: JTAG Debugger and programmer is used for flashing the firmware on to the board through a 10-pin connector.       
      
 ### &emsp; 2.2 SOFTWARE SETUP     
 
