@@ -41,19 +41,18 @@ Figure 3: BMCU Block Diagram shows the main elements and interconnections of the
   ![Figure 3. System Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_System_Block_Diagram.png)     
 _**Figure 3. System Block Diagram**_    
      
-### &emsp; 2.1 HARDWARE SETUP     
+### &emsp; 2.1 Evaluation Platform Components     
 
 This section focuses on the main elements that intercommunicate in the system. Check References for the required hardware.     
 
 | **Equipment** | **Manufacturer** | **Part Number / Description** |
 | :--- | :--- | :--- |
-| BMCU Board 	| Analog Devices | ADI BMCU Board |
-| EVAL-ADBMS1818 Slave board 	| Analog Devices | EVAL-ADBMS1818Z |  
-| JTAG Debugger	| Maxim Integrated | MAX32625PICO# |  
-| Battery Simulator Board | Analog Devices	| DC2472A |
-| USB Cable | Generic	| USB 2.0 Type-C to Type-A Male |
-| Duraclik-Ethernet cable | Custom Make	| 2 x Custom cables [For more details refer Section 2.1 Cable connections] |
-| RJ45 Ethernet | Generic	| RJ45 Ethernet Patch Internet Cable |
+| BMCU Board Unit 	| Analog Devices | ADI BMCU Board |
+| ADBMS1818 Slave Unit 	| Analog Devices | EVAL-ADBMS1818Z |  
+| DC2472A 18-Cell Stimulus Board | Analog Devices	| DC2472A |
+| ADI BMS UI Application EXE | Analog Devices	| Precompiled Sample Python Windows GUI Application |
+| ADI BMS UI Application Source | Analog Devices	| Python Source Code for Windows GUI Application |
+| BMS MASTER: BMCU Firmware Source code | Analog Devices	| Embedded Firmware targeting MAX32626ITK on the BMCU Board Unit |
   
 _**Table 2.   BMCU System Hardware Components**_    
 
