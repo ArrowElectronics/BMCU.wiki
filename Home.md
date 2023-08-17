@@ -24,7 +24,7 @@ This application note introduces the ABMS1818 Multicell Battery Stack Monitor wh
 * BMCU Board Unit (see Figure 1: BMCU Board Unit) 
 * ADBMS1818 Slave unit (see Figure 2: EVAL-ADBMS1818 Slave)
 * DC2472A 18-Cell Stimulus Board  
- - This application note also describes the system setup from a hardware and software perspective. Refer to the ADBMS1818 data sheet and the master unit documentation linked in the References section while using this application note.     
+This application note also describes the system setup from a hardware and software perspective. Refer to the ADBMS1818 data sheet and the master unit documentation linked in the References section while using this application note.     
 
   ![Figure 1. BMCU Board Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_1_BMCU_Board_Unit.jpg)   
 _**Figure 1. BMCU Board Unit**_    
