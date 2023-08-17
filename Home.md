@@ -110,11 +110,11 @@ The following parts are needed to create the two required DuraClik-Ethernet cabl
 * One Molex 797581009 cable, which has one cable crimp terminal 0797581009 on each end.
      
 
->     * Cut One Ethernet Cable in two equal parts
->     * Cut two 797581009 crimped cables into half
->     * Insert crimped end of the 797581009 cable pieces into the DuraClik Connector 5023510200
->     * Strip the free ends of the Ethernet cable and 797581009 cable pieces
->     * Solder the Ethernet cable and DuraClik cable together.          
+     * Cut One Ethernet Cable in two equal parts
+     * Cut two 797581009 crimped cables into half
+     * Insert crimped end of the 797581009 cable pieces into the DuraClik Connector 5023510200
+     * Strip the free ends of the Ethernet cable and 797581009 cable pieces
+     * Solder the Ethernet cable and DuraClik cable together.          
       
 This cable is used to connect and communicate ADBMS1818 board with BMCU board.
 
