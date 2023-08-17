@@ -102,9 +102,12 @@ The ADBMS1818 Slave Unit can be powered directly from the battery stack or from 
   ![Duraclick-Ethernet Cable Details](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Duraclick-Ethernet_Cable_Details.png)     
 _**DuraClik-Ethernet Cable Set Details**_     
 
-To connect and communicate between the BMCU Board Unit and two ADBMS1818 Slave Units, two DuraClik-Ethernet Cables are needed. ADBMS1818 Slave Units communicate between each other with normal Ethernet cables. If only one ADBMS1818 Slave Unit is used, there no requirement for a normal Ethernet cable. 
+To connect and communicate between the BMCU Board Unit and two ADBMS1818 Slave Units, two DuraClik-Ethernet Cables are needed. ADBMS1818 Slave Units communicate between each other with normal Ethernet cables. If only one ADBMS1818 Slave Unit is used, there no requirement for a normal Ethernet cable. With each additional ADBMS1818 Slave Unit in the system, an additional Ethernet cable is required.     
+
+The following parts are needed to create the two required DuraClik-Ethernet cables.  
    
-* 
+* One normal Ethernet cable   
+* One Molex 797581009 cable, which has one cable crimp terminal 0797581009 on each end.
      
 
      * Cut One Ethernet Cable in two equal parts
@@ -163,11 +166,20 @@ For debugging the project, follow the steps mentioned below:
 * Run the project on IDE.     
 * After running the project, “Status LED” on BMCU board will glow with a stedy green color.     
 
-**Running GUI:**
+     
 
-* Download BMCU Board GUI Executable(see the Reference Section).     
-* Open the extracted BMCU Board GUI Executable folder and over there open the application named ADI_BMS_Master     
-* After opening in the PC/Host configuration Tab set the required configuration data like OV, UV thresholds, COM port, baud rate, number of boards.     
+**BMCU Board Unit Software:**    
+
+When shipped, the BMCU Board Unit already has programmed flash and is already prepared for demonstrating the evalution platform.    
+
+**Running ADI BMS UI Application EXE:**
+
+* On the host computer, download BMCU Board GUI Executable(see the Reference Section).     
+* Open the extracted BMCU Board GUI Executable folder navigate to Executable\BMS Application\BMS-GUI      
+* Open the application named BMS-GUI.exe     
+* Determine the COM port of the BMCU Board Unit by going to windows Device Manager.     
+* After opening in the PC/Host configuration Tab set the required configuration data like OV, UV thresholds, COM port, number of boards.     
+* Set the baud rate to 115200     
 * Check the GUI user guide for detailed information, check References for link     
 
 ![Figure 4. BMCU Board GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_4_BMCU_Board_GUI.png)     
@@ -175,9 +187,7 @@ _**Figure 4. BMCU Board GUI**_
      
 ### &emsp; 2.3 TEST SETUP AND EVALUTION RESULTS     
 
- After making connections as per figure 3. launch the GUI application and fill in the required details.     
-
-After having started the GUI with configuration data, In first tab(PC/Host Configuration) stack voltage vs time graphs as plotted for each board as shown in Figure 5: GUI - PC/Host Configuration Tab     
+ Stack voltage vs time graphs are plotted for each board as shown in Figure 5: GUI - PC/Host Configuration Tab     
 
 In board tabs, real time cell voltages, gpio voltages are filled. The graph is plotted for the selected cells as shown in Figure 6: GUI - Board Tab     
 
@@ -194,8 +204,7 @@ _**Figure 6. GUI - Board Tab**_
 | 1. | Firmware Code | [https://github.com/ArrowElectronics/BCMU/tree/Development/Source/BMS_Master](https://github.com/ArrowElectronics/BCMU/tree/Development/Source/BMS_Master) |
 | 2. | GUI Application Code | [https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI](https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI) |  
 | 3. | GUI User Guide  | [https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf](https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf) |  
-| 4. | GUI Application(windows executable) 	| [https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe](https://github.com/ArrowElectronics/BCMU/blob/Development/Executable/BMS%20Application/BMS-GUI.exe) |  
-| 5. | BMCU Board Schematics | [https://github.com/ArrowElectronics/BMCU/blob/Development/Documents/Schematic.pdf](https://github.com/ArrowElectronics/BMCU/blob/Development/Documents/Schematic.pdf) |
+| 4. | BMCU Board Schematics | [https://github.com/ArrowElectronics/BMCU/blob/Development/Documents/Schematic.pdf](https://github.com/ArrowElectronics/BMCU/blob/Development/Documents/Schematic.pdf) |
   
 _**Table 3.   Reference links**_    
 
