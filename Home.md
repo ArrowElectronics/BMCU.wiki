@@ -38,8 +38,8 @@ This section describes the evaluation of the ADBMS1818 platform and lists the re
 
 Figure 3: BMCU Block Diagram shows the main elements and interconnections of the BMS system. The implementation (the number of slave units, the size of the battery) depend on the user application and specifications.
   
-  ![Figure 3. BMCU Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_BMCU_Block_Diagram.png)     
-_**Figure 3. BMCU Block Diagram**_    
+  ![Figure 3. System Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_System_Block_Diagram.png)     
+_**Figure 3. System Block Diagram**_    
      
 ### &emsp; 2.1 HARDWARE SETUP     
 
