@@ -54,30 +54,35 @@ This section focuses on the main elements that intercommunicate in the system. C
 | ADI BMS UI Application Source | Analog Devices	| Python Source Code for Windows GUI Application |
 | BMS MASTER: BMCU Firmware Source code | Analog Devices	| Embedded Firmware targeting MAX32626ITK on the BMCU Board Unit |
   
-_**Table 2.   BMCU System Hardware Components**_    
+_**Table 2.   BMCU System Components**_    
 
-**BMCU Board:**
+**BMCU Board Unit:**
 
-The BMCU board unit is comprised of the following main components:
+The Evaluation Platform Demo Software uses the following components on the BMCU Board Unit:
 
-* BMCU board consists of Microcontroller MAX32626ITK+ is present with ARM Cortex-M4 FPU Processor.     
-* USB Interface is available on the board for communication as well as power supply source.     
-* 2 IsoSPI ports and 2 Standard SPI(FRC) are available for communication with EVAL-ADBMS1818 slaves    
-* Onboard EEPROM is provided, connected via I2C.     
-* Arduino Shield connectors are available for extending the functionality of board.     
-* Isolated CAN Interface is provided using a SPI to CAN controller.     
+* Microcontroller MAX32626ITK+ with ARM Cortex-M4 FPU Processor.     
+* USB Interface for communication as well as power supply source.     
+* Two IsoSPI ports for communication with ADBMS1818 Slave Units 
 
-**EVAL-ADBMS1818 Slave board:**     
+There are also additional components on the BMCU Board Unit which are not used in the Demo Software but offer value and may be expanded upon by the customer:
+   
+* Two Standard SPI(FRC)
+* EEPROM via I2C.     
+* Arduino Shield connectors.     
+* Isolated CAN Interface via SPI.     
+* Host computer running Windows     
 
-The ADBMS1818 is a multicell battery stack monitor that measures up to 18 series connected battery cells with a total measurement error of less than 3mV. The cell measurement range of 0V to 5V makes the ADBMS1818 suitable for most battery chemistries. All 18 cells can be measured in 290μs, and lower data acquisition rates can be selected for high noise reduction.     
+**EVAL-ADBMS1818 Slave Unit:**     
+
+The ADBMS1818 Multicell Battery Stack Monitor can measure up to 18 series connected battery cells with a total measurement error of less than 3mV. The cell measurement range of 0V to 5V makes the ADBMS1818 suitable for most battery chemistries. All 18 cells can be measured in 290μs, and lower data acquisition rates can be selected for high noise reduction.     
 
 Multiple ADBMS1818 devices can be connected in series, permitting simultaneous cell monitoring of long, high voltage battery strings. Each ADBMS1818 has an isoSPI interface for high speed, RF immune, long-distance communications. Multiple devices are connected in a daisy chain with one host processor connection for all devices. This daisy chain can be operated bidirectionally, ensuring communication integrity, even in the event of a fault along the communication path.     
 
-The ADBMS1818 can be powered directly from the battery stack or from an isolated supply. The ADBMS1818 includes passive balancing for each cell, with individual PWM duty cycle control for each cell. Other features include an onboard 5V regulator, nine general purpose I/O lines and a sleep mode, where current consumption is reduced to 6μA.     
+The ADBMS1818 Slave Unit can be powered directly from the battery stack or from an isolated supply. In this evaluation platform, the ADBMS1818 Slave unit is powered by the DC2472A 18-Cell Stimulus Board. The ADBMS1818 includes passive balancing for each cell, with individual PWM duty cycle control for each cell. Other features include an onboard 5V regulator, nine general purpose I/O lines and a sleep mode, where current consumption is reduced to 6μA.     
 
-**Using the DC2472A 18-Cell Simulator Demo Board:**     
+**Using the DC2472A 18-Cell Simulus Board:**     
 
- The DC2472A USB powered board provides a simple battery stack simulator and can be used to mimic up to 18 cells connected in series. The number of output rails (cells) can be reduced and adjusted using the jumpers. This board simulates 1V5 and 4V2 per cell, which is suitable for several battery chemistries     
+ The DC2472A 18-Cell Simulus Board is a simple battery stack simulator and can be used to mimic up to 18 cells connected in series. It is powered from a USB connection. The number of output rails (cells) can be reduced and adjusted using the jumpers. This board simulates 1.5 volts and 4.2 volts per cell, which is suitable for several battery chemistries.     
  
  Make connections of the BMCU boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMCU Block Diagram.     
 
