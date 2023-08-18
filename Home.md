@@ -29,8 +29,11 @@ This application note also describes the system setup from a hardware and softwa
   ![Figure 1. BMCU Board Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_1_BMCU_Board_Unit.jpg)   
 _**Figure 1. BMCU Board Unit**_    
 
-  ![Figure 2. BMCU Board Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_2_EVAL_ADBMS1818_Slave.png)   
-_**Figure 2. EVAL-ADBMS1818 Slave**_    
+  ![Figure 2. EVAL ADBMS1818 Slave](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_2_EVAL_ADBMS1818_Slave.png)   
+_**Figure 2. EVAL-ADBMS1818 Slave**_        
+
+  ![Figure 3. DC2472A](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_3_DC2472A.png)   
+_**Figure 3. DC2472A**_    
 
 ## 2. BMS SYSTEM SETUP
 
@@ -38,8 +41,8 @@ This section describes the evaluation of the ADBMS1818 platform and lists the re
 
 Figure 3: BMCU Block Diagram shows the main elements and interconnections of the BMS system. The implementation (the number of slave units, the size of the battery) depend on the user application and specifications.
   
-  ![Figure 3. System Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_3_System_Block_Diagram.png)     
-_**Figure 3. System Block Diagram**_    
+  ![Figure 4. BMCU Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_4_BMCU_Block_Diagram.png)     
+_**Figure 4. BMCU Block Diagram**_    
      
 ### &emsp; 2.1 Evaluation Platform Components     
 
@@ -180,8 +183,8 @@ When shipped, the BMCU Board Unit already has programmed flash and is already pr
 * Set the baud rate to 115200     
 * Check the GUI user guide for detailed information, check References for link     
 
-![Figure 4. BMCU Board GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_4_BMCU_Board_GUI.png)     
-_**Figure 4. BMCU Board GUI**_    
+![Figure 5. BMCU Board GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_5_BMCU_Board_GUI.png)     
+_**Figure 5. BMCU Board GUI**_    
      
 ### &emsp; 2.3 TEST SETUP AND EVALUTION RESULTS     
 
@@ -189,11 +192,11 @@ _**Figure 4. BMCU Board GUI**_
 
 In board tabs, real time cell voltages, gpio voltages are filled. The graph is plotted for the selected cells as shown in Figure 6: GUI - Board Tab     
 
-![Figure 5. GUI - PC/Host Configuration Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_5_GUI_PC_Host_configuration_tab.png)     
-_**Figure 5. GUI - PC/Host Configuration Tab**_    
+![Figure 6. GUI - PC/Host Configuration Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_6_GUI_PC_Host_configuration_tab.png)     
+_**Figure 6. GUI - PC/Host Configuration Tab**_    
 
-![Figure 6. GUI - Board Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_6_GUI_board_tab.png)     
-_**Figure 6. GUI - Board Tab**_    
+![Figure 7. GUI - Board Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_7_GUI_board_tab.png)     
+_**Figure 7. GUI - Board Tab**_    
 
 ## 3. REFERENCES  
      
