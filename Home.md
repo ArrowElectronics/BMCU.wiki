@@ -199,10 +199,8 @@ _**Figure 6. GUI - Board Tab**_
      
 | **No.** | **Document** | **Path** |
 | :--- | :--- | :--- |
-| 1. | Firmware Code | [https://github.com/ArrowElectronics/BCMU/tree/Development/Source/BMS_Master](https://github.com/ArrowElectronics/BCMU/tree/Development/Source/BMS_Master) |
-| 2. | GUI Application Code | [https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI](https://github.com/ArrowElectronics/BCMU/tree/Development/Source/ADI_BMS_UI) |  
-| 3. | GUI User Guide  | [https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf](https://github.com/ArrowElectronics/BCMU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf) |  
-| 4. | BMCU Board Schematics | [https://github.com/ArrowElectronics/BMCU/blob/Development/Documents/Schematic.pdf](https://github.com/ArrowElectronics/BMCU/blob/Development/Documents/Schematic.pdf) |
+| 1. | Reference Code | [https://github.com/ArrowElectronics/BMCU/tree/Development](https://github.com/ArrowElectronics/BCMU/tree/Development/Source/BMS_Master) |
+| 2. | BMCU Board Schematics | [https://github.com/ArrowElectronics/BMCU/blob/Development/Documents/Schematic.pdf](https://github.com/ArrowElectronics/BMCU/blob/Development/Documents/Schematic.pdf) |
   
 _**Table 3.   Reference links**_    
 
