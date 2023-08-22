@@ -17,7 +17,7 @@
 
 ## 1. INTRODUCTION  
 
-The main function of a Battery Monitoring System(BMS) is to keep the different cells of the battery pack inside their safe operating area. The ADBMS1818 Multicell Battery Stack Monitor described in this application note is a solution featuring the ADBMS1818, an Analog Devices, Inc., cell monitoring IC.    
+The main function of a Battery Monitoring System is to keep the different cells of the battery pack inside their safe operating area. The ADBMS1818 Multicell Battery Stack Monitor described in this application note is a solution featuring the ADBMS1818, an Analog Devices, Inc., cell monitoring IC.    
 
 This application note introduces the ADBMS1818 Multicell Battery Stack Monitor which is an evaluation platform, consisting of the following boards. 
 
@@ -35,7 +35,7 @@ _**Figure 2. EVAL-ADBMS1818 Slave**_
   ![Figure 3. DC2472A](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_3_DC2472A.png)   
 _**Figure 3. DC2472A**_    
 
-## 2. BMS SYSTEM SETUP
+## 2. EVALUATION PLATFORM SETUP
 
 This section describes the evaluation of the ADBMS1818 platform and lists the required steps for both hardware and software setup.
 
