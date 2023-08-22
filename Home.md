@@ -4,7 +4,7 @@
 
 ## Table of Contents   
 [1. INTRODUCTION](https://github.com/ArrowElectronics/BCMU/wiki/#1-introduction)     
-[2. BMS SYSTEM SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#2-bms-system-setup)     
+[2. EVALUATION PLATFORM SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#2-evaluation-platform-setup)     
 &nbsp;&nbsp;&nbsp;&nbsp;[2.1 HARDWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#21-hardware-setup)     
 &nbsp;&nbsp;&nbsp;&nbsp;[2.2 SOFTWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#22-software-setup)     
 &nbsp;&nbsp;&nbsp;&nbsp;[2.3 TEST SETUP AND EVALUTION RESULTS](https://github.com/ArrowElectronics/BCMU/wiki#23-test-setup-and-evalution-results)     
