@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[2.2 SOFTWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#22-software-setup)     
 &nbsp;&nbsp;&nbsp;&nbsp;[2.3 TEST SETUP AND EVALUTION RESULTS](https://github.com/ArrowElectronics/BCMU/wiki#23-test-setup-and-evalution-results)     
 [3. REFERENCES](https://github.com/ArrowElectronics/BCMU/wiki/#3-references)     
-[4. Contact Us](mailto:gc.in.bmcu_support@arrow.com)
+[4. Contact Us](mailto:gc.global.gc.in.bmcu_support@arrow.com)
 
   
 ***
