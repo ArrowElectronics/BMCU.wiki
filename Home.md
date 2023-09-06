@@ -207,7 +207,7 @@ _**Figure 7. GUI - Board Tab**_
   
 _**Table 3.   Reference links**_    
 
-## 4. [Contact Us](mailto:gc.in.bmcu_support@einfochips.com)  
+## 4. [Contact Us](mailto:gc.global.gc.in.bmcu_support@arrow.com)  
 
      
  
