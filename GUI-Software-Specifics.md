@@ -35,5 +35,5 @@ After Connect button is pressed the system tabs and board tabs will be created a
 
 #### &emsp; 1.1.1.1 COM Port     
 
-      
+Use this field for setting the COM port which is created after hardware setup is done
 
