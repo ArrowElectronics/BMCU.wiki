@@ -1,6 +1,6 @@
     
 
-**Running ADI BMS UI Application EXE:**
+## Running ADI BMS UI Application EXE:
 
 * On the host computer, download BMCU Board GUI Executable(see the Reference Section).     
 * Open the extracted BMCU Board GUI Executable folder navigate to Executable\BMS Application\BMS-GUI      
@@ -13,3 +13,19 @@
 ![Figure 5. BMCU Board GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_5_BMCU_Board_GUI.png)     
 _**Figure 5. BMCU Board GUI**_    
      
+## 1. GUI FlOW  
+
+The following figure shows the top-level GUI communication flow.    
+
+![GUI Measurement Flow](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/GUI_Measurement_Flow.png)     
+_**GUI Measurement Flow**_    
+
+    
+     
+### &emsp; 1.1 PC/Host Configuration Tab     
+
+This is the first tab, use this tab for setting the required configuration data and then click connect button. NOTE: This UI works for atmost 3 boards, hence select boards is limited to 3 and and after disconnecting if different configuration data needs to be filled(specific to boards) then restart GUI.    
+
+![Configuaration Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab.png)     
+_**Configuaration Tab**_    
+
