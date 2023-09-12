@@ -29,3 +29,11 @@ This is the first tab, use this tab for setting the required configuration data 
 ![Configuration Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab.png)     
 _**Configuration Tab**_    
 
+After Connect button is pressed the system tabs and board tabs will be created and Connect button name will change to Disconnect.       
+     
+### &emsp; 1.1.1 Configuration     
+
+#### &emsp; 1.1.1.1 COM Port     
+
+      
+
