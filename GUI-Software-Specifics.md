@@ -26,6 +26,6 @@ _**GUI Measurement Flow**_
 
 This is the first tab, use this tab for setting the required configuration data and then click connect button. NOTE: This UI works for atmost 3 boards, hence select boards is limited to 3 and and after disconnecting if different configuration data needs to be filled(specific to boards) then restart GUI.    
 
-![Configuaration Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab.png)     
-_**Configuaration Tab**_    
+![Configuration Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab.png)     
+_**Configuration Tab**_    
 
