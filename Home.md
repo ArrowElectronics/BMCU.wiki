@@ -173,6 +173,8 @@ For debugging the project, follow the steps mentioned below:
 
 When shipped, the BMCU Board Unit already has programmed flash and is already prepared for demonstrating the evalution platform.    
 
+## 3. GUI Software Setup
+
 **Running ADI BMS UI Application EXE:**
 
 * On the host computer, download BMCU Board GUI Executable(see the Reference Section).     
