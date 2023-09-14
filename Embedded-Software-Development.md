@@ -65,3 +65,9 @@ When shipped, the BMCU Board Unit already has programmed flash and is already pr
 • select FORWARD/REVERSE as per the the requirement    
 • Then compile and re flash the image to board    
 
+
+## GUI Software Development    
+
+* If you have not already downloaded the repository, go here: https://github.com/ArrowElectronics/BMCU/tree/Development    
+* Download and unzip the zip file    
+* Navigate to BMCU-Development\Source\ADI_BMS_UI
