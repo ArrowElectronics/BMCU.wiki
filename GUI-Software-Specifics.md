@@ -64,7 +64,7 @@ Use this field for setting over voltage threshold that should be given in units 
 * For disconnect operation click on Disconnect button. 
 * After clicking on Disconnect button, it will change to Connect button.    
 
-![Configuration Tab After Connect](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab_After_Connect.png)     
+![Configuration Tab After Connect](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab_After_Connect.jpg)     
 _**Configuration Tab After Connect**_    
 
 
