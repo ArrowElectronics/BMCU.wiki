@@ -167,4 +167,10 @@ _**BMS Control Unit Reference**_
 3. Once UI is started with specific configuration then to load a different configuration (COM port, no. of boards so on), restart the UI.    
 4. After hitting “Connect” button on the “PC Configuration Tab”, GUI takes few seconds to update
 status and may be unresponsive for few seconds.    
-5. Cell Open Wire detection algorithm does not give expected results.
+5. Cell Open Wire detection algorithm does not give expected results.    
+
+## GUI Software Development    
+
+* If you have not already downloaded the repository, go here: https://github.com/ArrowElectronics/BMCU/tree/Development    
+* Download and unzip the zip file    
+* Navigate to BMCU-Development\Source\ADI_BMS_UI
