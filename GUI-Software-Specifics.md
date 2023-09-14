@@ -62,5 +62,9 @@ Use this field for setting over voltage threshold that should be given in units 
 * For connect operation fill in the required configuration details and click on Connect button. 
 * After clicking on Connect button, it will change to Disconnect button and board tabs, BMS-CTRL tabs will be created. 
 * For disconnect operation click on Disconnect button. 
-* After clicking on Disconnect button, it will change to Connect button.
+* After clicking on Disconnect button, it will change to Connect button.    
+
+![Configuration Tab After Connect](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab_After_Connect.png)     
+_**Configuration Tab After Connect**_    
+
 
