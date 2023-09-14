@@ -155,10 +155,11 @@ _**Board Tab with Graph**_
 * Click on a particular ADI part block takes to the product page.    
 * At left bottom corner a button with name “Click here for Schematics” is available    
 
-  NOTE: Schematics link need to be updated for this button.(From source code need to assign link to variable “link_of_Schematics_str“ from constant.py file)     
+ NOTE: Schematics link need to be updated for this button.(From source code need to assign link to variable “link_of_Schematics_str“ from constant.py file)     
   
 ![BMS Control Unit Reference](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/BMS_Control_Unit_Reference.png)     
 _**BMS Control Unit Reference**_    
      
-     
+## 2. KNOWN ISSUES AND LIMITATIONS
 
+1. The GUI works for a maximum of 3 boards.
