@@ -55,12 +55,12 @@ When shipped, the BMCU Board Unit already has programmed flash and is already pr
      
 ### &emsp; 2 Firmware Configuration
 
-  By default the Interface direction is selected as forward, to change the direction of interface modify the below mentioned code.
+  By default the Interface direction is selected as forward, to change the direction of interface modify the below mentioned code.    
 
-  In File : BMS_Master/Drivers/bms_dura_frc_spi.c , at Line 30
+  In File : BMS_Master/Drivers/bms_dura_frc_spi.c , at Line 30    
 
 
-  static dura_frc_direction spi_direction = FORWARD;
+  static dura_frc_direction spi_direction = FORWARD;    
 
 • select FORWARD/REVERSE as per the the requirement    
 • Then compile and re flash the image to board    
