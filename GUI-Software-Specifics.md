@@ -97,9 +97,10 @@ _**Board Tab with Graph**_
 
 * These faults are board specific faults.    
 
-#### &emsp; 1.2.1.1 CELL OV     
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_1.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_2.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_3.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_4.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_5.png)         
 
-* 
-
-     
 
