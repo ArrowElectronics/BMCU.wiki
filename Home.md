@@ -87,7 +87,7 @@ The ADBMS1818 Slave Unit can be powered directly from the battery stack or from 
 
  The DC2472A 18-Cell Simulus Board is a simple battery stack simulator and can be used to mimic up to 18 cells connected in series. It is powered from a USB connection. The number of output rails (cells) can be reduced and adjusted using the jumpers. This board simulates 1.5 volts and 4.2 volts per cell, which is suitable for several battery chemistries.     
 
-**Evaluation Platform Setup:**          
+### &emsp; 2.2 Evaluation Platform Setup:          
  
  Make connections of the BMCU boards with EVAL-ADBMS1818 boards as shown in Figure 3: BMCU Block Diagram.     
 
@@ -198,7 +198,7 @@ _**Figure 6. GUI - PC/Host Configuration Tab**_
 ![Figure 7. GUI - Board Tab](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_7_GUI_board_tab.png)     
 _**Figure 7. GUI - Board Tab**_    
 
-## 3. REFERENCES  
+## 4. REFERENCES  
      
 | **No.** | **Document** | **Path** |
 | :--- | :--- | :--- |
@@ -207,7 +207,7 @@ _**Figure 7. GUI - Board Tab**_
   
 _**Table 3.   Reference links**_    
 
-## 4. [Contact Us](mailto:gc.global.gc.in.bmcu_support@arrow.com)  
+## 5. [Contact Us](mailto:gc.global.gc.in.bmcu_support@arrow.com)  
 
      
  
