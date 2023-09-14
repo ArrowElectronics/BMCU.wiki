@@ -79,19 +79,12 @@ _**Configuration Tab After Start**_
 
 ### &emsp;1.1.2 System Status     
 
-This field indicates the whole system status with the following 2 sub fields.
+This field indicates the whole system status with the following 2 sub fields.    
 
-#### &emsp; 1.1.2.1 Connection status button     
-
-This field indicates the connection status.
-
-#### &emsp; 1.1.2.2 Baud Rate     
-
-This field indicates the communication fault.     
-
-#### &emsp; 1.1.1.3 No of Boards     
-
-This field indicates the IsoSPI communication fault.     
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/System_status_1.png)     
+_****_    
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/System_status_2.png)     
+_****_    
      
 ### &emsp; 1.2 ADBMS Board Tab     
 
