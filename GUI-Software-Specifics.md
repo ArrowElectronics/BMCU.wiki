@@ -162,4 +162,9 @@ _**BMS Control Unit Reference**_
      
 ## 2. KNOWN ISSUES AND LIMITATIONS
 
-1. The GUI works for a maximum of 3 boards.
+1. The GUI works for a maximum of 3 boards.    
+2. For the first time, opening GUI application will take some time to load.    
+3. Once UI is started with specific configuration then to load a different configuration (COM port, no. of boards so on), restart the UI.    
+4. After hitting “Connect” button on the “PC Configuration Tab”, GUI takes few seconds to update
+status and may be unresponsive for few seconds.    
+5. Cell Open Wire detection algorithm does not give expected results.
