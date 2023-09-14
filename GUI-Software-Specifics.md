@@ -64,7 +64,17 @@ Use this field for setting over voltage threshold that should be given in units 
 * For disconnect operation click on Disconnect button. 
 * After clicking on Disconnect button, it will change to Connect button.    
 
-![Configuration Tab After Connect](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab_After_Connect.jpg)     
+![Configuration Tab After Connect](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab_After_Connect.png)     
 _**Configuration Tab After Connect**_    
+     
+#### &emsp; 1.1.1.8 Start/Stop     
 
+* Click on the Start button for starting the measurement
+* After clicking on Start button, it will change to Stop button and Stack graph in Host configuration starts plotting with respect to the board’s stack voltage, readings and graph in the board tabs will be updated as per its value.
+* For stop operation click on Stop button.
+* After clicking on Stop button, it will change to Start button.    
+
+![Configuration Tab After Start](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab_After_Start.png)     
+_**Configuration Tab After Start**_    
+ 
 
