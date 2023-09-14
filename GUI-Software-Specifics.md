@@ -31,7 +31,7 @@ _**Configuration Tab**_
 
 After Connect button is pressed the system tabs and board tabs will be created and Connect button name will change to Disconnect.       
 
-### &emsp; 1.1.1 Configuration     
+### &emsp;1.1.1 Configuration     
 
 #### &emsp; 1.1.1.1 COM Port     
 
