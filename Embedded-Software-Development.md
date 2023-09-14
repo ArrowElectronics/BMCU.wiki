@@ -1,0 +1,1 @@
+JTAG: JTAG Debugger and programmer is used for flashing the firmware on to the board through a 10-pin connector.
