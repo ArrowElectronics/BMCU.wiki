@@ -35,5 +35,32 @@ After Connect button is pressed the system tabs and board tabs will be created a
 
 #### &emsp; 1.1.1.1 COM Port     
 
-Use this field for setting the COM port which is created after hardware setup is done.
+Use this field for setting the COM port which is created after hardware setup is done.     
+
+#### &emsp; 1.1.1.2 Baud Rate     
+
+Baud rate (115200) is available for now and it will work fine.     
+
+#### &emsp; 1.1.1.3 No of Boards     
+
+Use this drop down for selecting the number of ADBMS boards you wish to connect and monitor.     
+
+#### &emsp; 1.1.1.4 Sample Rate     
+
+This field is for frequency of at which the readings need to be updated in GUI.     
+
+#### &emsp; 1.1.1.5 Under Voltage     
+
+Use this field for setting under voltage threshold that should be given in units V, with respect to this UV faults will occur.     
+
+#### &emsp; 1.1.1.6 Over Voltage     
+
+Use this field for setting over voltage threshold that should be given in units V, with respect to this OV faults will occur.     
+
+#### &emsp; 1.1.1.7 Connect/Disconnect     
+
+* For connect operation fill in the required configuration details and click on Connect button. 
+* After clicking on Connect button, it will change to Disconnect button and board tabs, BMS-CTRL tabs will be created. 
+* For disconnect operation click on Disconnect button. 
+* After clicking on Disconnect button, it will change to Connect button.
 
