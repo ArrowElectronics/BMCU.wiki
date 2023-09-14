@@ -103,4 +103,62 @@ _**Board Tab with Graph**_
 ![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_4.png)         
 ![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_5.png)         
 
+   
+     
+### &emsp; 1.2.2 Cell Voltages     
+
+* The fields under this section displays the cell voltages of each cell from cell-1(C1V) to cell- 18(C18V).         
+
+### &emsp; 1.2.3 GPIO Voltages     
+
+* The fields under this section displays the gpio voltages of each gpio from gpio-1(G1V) to gpio- 9(G9V).         
+
+### &emsp; 1.2.4 Stat Value     
+
+#### &emsp; 1.2.4.1 Stack(voltage)     
+
+* This field indicates the current board’s total cell voltage.         
+
+#### &emsp; 1.2.4.2 ITMP     
+
+* This field indicates the current board’s Internal Die Temperature value.         
+
+#### &emsp; 1.2.4.3 VregA     
+
+* This field indicates the current board’s analog power supply voltage value.         
+
+#### &emsp; 1.2.4.4 VregD     
+
+* This field indicates the current board’s digital power supply voltage value.         
+
+#### &emsp; 1.2.4.5 REV     
+
+* This field indicates the current board’s revision number.         
+
+#### &emsp; 1.2.4.6 MUXFAIL     
+
+* This field indicates the current board’s mux fail status after having self-test.         
+
+#### &emsp; 1.2.4.7 THSD     
+
+* This field indicates the current board’s thermal shutdown status.         
+
+### &emsp; 1.2.5 Cell/Stack Voltage measurement     
+
+* Time[s] vs Voltage[V] is present on right side of the tab, to check the graph of a particular cell first click on the Start Graph button and check the required cell’s field.     
+* For cell voltage within the range the cells color will be in white color and for UV and OV the cell will be filled with the respective fault’s color.    
+
+### &emsp; 1.3 BMS Control Unit     
+
+* This tab consists of the block diagram of all the ADI parts used in this project.    
+* Each ADI part block is connected to it’s respective webpage.    
+* Click on a particular ADI part block takes to the product page.    
+* At left bottom corner a button with name “Click here for Schematics” is available    
+
+NOTE: Schematics link need to be updated for this button.(From source code need to assign link to variable “link_of_Schematics_str“ from constant.py file)     
+
+![BMS Control Unit Reference](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/BMS_Control_Unit_Reference.png)     
+_**BMS Control Unit Reference**_    
+     
+     
 
