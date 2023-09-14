@@ -75,6 +75,40 @@ _**Configuration Tab After Connect**_
 * After clicking on Stop button, it will change to Start button.    
 
 ![Configuration Tab After Start](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Configuration_tab_After_Start.png)     
-_**Configuration Tab After Start**_    
- 
+_**Configuration Tab After Start**_        
+
+### &emsp;1.1.2 System Status     
+
+This field indicates the whole system status with the following 2 sub fields.
+
+#### &emsp; 1.1.2.1 Connection status button     
+
+This field indicates the connection status.
+
+#### &emsp; 1.1.2.2 Baud Rate     
+
+This field indicates the communication fault.     
+
+#### &emsp; 1.1.1.3 No of Boards     
+
+This field indicates the IsoSPI communication fault.     
+     
+### &emsp; 1.2 ADBMS Board Tab     
+
+* Maximum boards supported by this GUI is 3  
+* Depending on the board count specified in configuration data, that number of board tabs are created having one board selected for each tab.  
+* For monitoring a particular board, click on that numbered board tab.    
+
+![Board Tab with Graph](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Board_tab_with_Graph.png)     
+_**Board Tab with Graph**_    
+     
+### &emsp; 1.2.1 Faults     
+
+* These faults are board specific faults.    
+
+#### &emsp; 1.2.1.1 CELL OV     
+
+* 
+
+     
 
