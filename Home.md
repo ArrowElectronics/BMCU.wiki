@@ -172,8 +172,12 @@ All rights in intellectual property owned or licensed by Seller or Supplier are 
 <br>  
 
 ***
+    
+## GUI Software Development    
 
-
+* If you have not already downloaded the repository, go here: https://github.com/ArrowElectronics/BMCU/tree/Development    
+* Download and unzip the zip file    
+* Navigate to BMCU-Development\Executable\BMS Application\BMS-GUI.exe
 
 
 
