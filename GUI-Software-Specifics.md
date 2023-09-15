@@ -97,11 +97,11 @@ _**Board Tab with Graph**_
 
 * These faults are board specific faults.    
 
-![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_1.png)         
-![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_2.png)         
-![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_3.png)         
-![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_4.png)         
-![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_5.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_1_.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_2_.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_3_.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_4_.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Faults_5_.png)         
 
    
      
