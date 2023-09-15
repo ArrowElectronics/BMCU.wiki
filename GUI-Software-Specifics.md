@@ -81,8 +81,8 @@ _**Configuration Tab After Start**_
 
 This field indicates the whole system status with the following 2 sub fields.    
 
-![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/System_status_1.png)         
-![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/System_status_2.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/System_status_1_.png)         
+![](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/System_status_2_.png)         
      
 ### &emsp; 1.2 ADBMS Board Tab     
 
