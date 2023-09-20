@@ -131,7 +131,7 @@ This cable is used to connect and communicate ADBMS1818 board with BMCU board.
 * Determine the COM port of the BMCU Board Unit by going to windows Device Manager.     
 * After opening in the PC/Host configuration Tab set the required configuration data like OV, UV thresholds, COM port, number of boards.     
 * Set the baud rate to 115200     
-* Check the GUI user guide for detailed information, check References for link     
+* Check the GUI user guide for detailed information, as per below link https://github.com/ArrowElectronics/BMCU/blob/Development/Documents/ei_SW_BMS_GUI_User_Guide.pdf     
 
 ![Figure 5. BMCU Board GUI](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_5_BMCU_Board_GUI.png)     
 _**Figure 5. BMCU Board GUI**_    
