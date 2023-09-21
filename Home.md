@@ -4,7 +4,7 @@
 
 ## Table of Contents   
 [1. INTRODUCTION](https://github.com/ArrowElectronics/BCMU/wiki/#1-introduction)     
-[2. EVALUATION PLATFORM SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#2-evaluation-platform-setup)     
+[2. ADI-BATTERY-STACK-MONITOR SYSTEM SETUP](https://github.com/ArrowElectronics/BCMU/wiki/#2-evaluation-platform-setup)     
 &nbsp;&nbsp;&nbsp;&nbsp;[2.1 HARDWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#21-hardware-setup)     
 &nbsp;&nbsp;&nbsp;&nbsp;[2.2 SOFTWARE SETUP](https://github.com/ArrowElectronics/BCMU/wiki#22-software-setup)     
 &nbsp;&nbsp;&nbsp;&nbsp;[2.3 TEST SETUP AND EVALUTION RESULTS](https://github.com/ArrowElectronics/BCMU/wiki#23-test-setup-and-evalution-results)     
@@ -17,29 +17,29 @@
 
 ## 1. INTRODUCTION  
 
-The main function of a Battery Monitoring System is to keep the different cells of the battery pack inside their safe operating area. The ADBMS1818 Multicell Battery Stack Monitor described in this application note is a solution featuring the ADBMS1818, an Analog Devices, Inc., cell monitoring IC.    
+The main function of a Battery Monitoring System is to keep the different cells of the battery pack inside their safe operating area. The ADI-BATTERY-STACK-MONITOR described in this application note is a solution featuring the ADBMS1818, an Analog Devices, Inc., cell monitoring IC.    
 
 This application note introduces the ADBMS1818 Multicell Battery Stack Monitor which is an evaluation platform, consisting of the following boards. 
 
 * BMCU Board Unit (see Figure 1: BMCU Board Unit) 
-* ADBMS1818 Slave unit (see Figure 2: EVAL-ADBMS1818 Slave)
+* EVAL-ADBMS1818 Slave Battery Stack Monitor ADBMS1818 Slave unit (see Figure 2: EVAL-ADBMS1818 Slave Battery Stack Monitor)
 * DC2472A 18-Cell Stimulus Board  
 This application note also describes the system setup from a hardware and software perspective. Refer to the ADBMS1818 data sheet and the master unit documentation linked in the References section while using this application note.     
 
   ![Figure 1. BMCU Board Unit](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_1_BMCU_Board_Unit.jpg)   
 _**Figure 1. BMCU Board Unit**_    
 
-  ![Figure 2. EVAL ADBMS1818 Slave](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_2_EVAL_ADBMS1818_Slave.png)   
-_**Figure 2. EVAL-ADBMS1818 Slave**_        
+  ![Figure 2. EVAL ADBMS1818 Slave Battery Stack Monitor](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_2_EVAL_ADBMS1818_Slave.png)   
+_**Figure 2. EVAL-ADBMS1818 Slave Battery Stack Monitor**_        
 
   ![Figure 3. DC2472A](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/figure_3_DC2472A.png)   
 _**Figure 3. DC2472A**_    
 
-## 2. EVALUATION PLATFORM SETUP
+## 2. ADI-BATTERY-STACK-MONITOR SYSTEM SETUP
 
-This section describes the evaluation of the ADBMS1818 platform and lists the required steps for both hardware and software setup.
+This section describes the evaluation of the ADI-BATTERY-STACK-MONITOR and lists the required steps for both hardware and software setup.
 
-Figure 3: BMCU Block Diagram shows the main elements and interconnections of the BMS system. The implementation (the number of slave units, the size of the battery) depend on the user application and specifications.
+Figure 3: The ADI-BATTERY-STACK-MONITOR System Block Diagram shows the main elements and interconnections of the battery monitoring system. The implementation can include various number of slave units and battery voltages depending on the user application and specifications.
   
   ![Figure 4. BMCU Block Diagram](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Figure_4_BMCU_Block_Diagram.png)     
 _**Figure 4. BMCU Block Diagram**_    
@@ -51,7 +51,7 @@ This section focuses on the main elements that intercommunicate in the system. C
 | **Equipment** | **Manufacturer** | **Part Number / Description** |
 | :--- | :--- | :--- |
 | BMCU Board Unit 	| Analog Devices | ADI BMCU Board |
-| ADBMS1818 Slave Unit 	| Analog Devices | EVAL-ADBMS1818Z |  
+| EVAL-ADBMS1818 Slave Battery Stack Monitor 	| Analog Devices | EVAL-ADBMS1818Z |  
 | DC2472A 18-Cell Stimulus Board | Analog Devices	| DC2472A |
 | ADI BMS UI Application EXE | Analog Devices	| Precompiled Sample Python Windows GUI Application |
 | ADI BMS UI Application Source | Analog Devices	| Python Source Code for Windows GUI Application |
@@ -65,7 +65,7 @@ The Evaluation Platform Demo Software uses the following components on the BMCU 
 
 * Microcontroller MAX32626ITK+ with ARM Cortex-M4 FPU Processor.     
 * USB Interface for communication as well as power supply source.     
-* Two IsoSPI ports for communication with ADBMS1818 Slave Units 
+* Two IsoSPI ports for communication with EVAL-ADBMS1818 Slave Battery Stack Monitors 
 
 There are also additional components on the BMCU Board Unit which are not used in the Demo Software but offer value and may be expanded upon by the customer:
    
@@ -75,13 +75,13 @@ There are also additional components on the BMCU Board Unit which are not used i
 * Isolated CAN Interface via SPI.     
 * Host computer running Windows     
 
-**EVAL-ADBMS1818 Slave Unit:**     
+**EVAL-ADBMS1818 Slave Battery Stack Monitor:**     
 
-The ADBMS1818 Multicell Battery Stack Monitor can measure up to 18 series connected battery cells with a total measurement error of less than 3mV. The cell measurement range of 0V to 5V makes the ADBMS1818 suitable for most battery chemistries. All 18 cells can be measured in 290μs, and lower data acquisition rates can be selected for high noise reduction.     
+The ADI-BATTERY-STACK-MONITOR can measure up to 18 series connected battery cells with a total measurement error of less than 3mV. The cell measurement range of 0V to 5V makes the ADBMS1818 suitable for most battery chemistries. All 18 cells can be measured in 290μs, and lower data acquisition rates can be selected for high noise reduction.     
 
 Multiple ADBMS1818 devices can be connected in series, permitting simultaneous cell monitoring of long, high voltage battery strings. Each ADBMS1818 has an isoSPI interface for high speed, RF immune, long-distance communications. Multiple devices are connected in a daisy chain with one host processor connection for all devices. This daisy chain can be operated bidirectionally, ensuring communication integrity, even in the event of a fault along the communication path.     
 
-The ADBMS1818 Slave Unit can be powered directly from the battery stack or from an isolated supply. In this evaluation platform, the ADBMS1818 Slave unit is powered by the DC2472A 18-Cell Stimulus Board. The ADBMS1818 includes passive balancing for each cell, with individual PWM duty cycle control for each cell. Other features include an onboard 5V regulator, nine general purpose I/O lines and a sleep mode, where current consumption is reduced to 6μA.     
+The EVAL-ADBMS1818 Slave Battery Stack Monitor can be powered directly from the battery stack or from an isolated supply. In this evaluation platform, the EVAL-ADBMS1818 Slave Battery Stack Monitor is powered by the DC2472A 18-Cell Stimulus Board. The ADBMS1818 includes passive balancing for each cell, with individual PWM duty cycle control for each cell. Other features include an onboard 5V regulator, nine general purpose I/O lines and a sleep mode, where current consumption is reduced to 6μA.     
 
 **Using the DC2472A 18-Cell Simulus Board:**     
 
@@ -105,7 +105,7 @@ The ADBMS1818 Slave Unit can be powered directly from the battery stack or from 
   ![Duraclick-Ethernet Cable Details](https://github.com/ArrowElectronics/BMCU/blob/Development/Wiki/images/Duraclick-Ethernet_Cable_Details.png)     
 _**DuraClik-Ethernet Cable Set Details**_     
 
-To connect and communicate between the BMCU Board Unit and two ADBMS1818 Slave Units, two DuraClik-Ethernet Cables are needed. ADBMS1818 Slave Units communicate between each other with normal Ethernet cables. If only one ADBMS1818 Slave Unit is used, there no requirement for a normal Ethernet cable. With each additional ADBMS1818 Slave Unit in the system, an additional Ethernet cable is required.     
+To connect and communicate between the BMCU Board Unit and two EVAL-ADBMS1818 Slave Battery Stack Monitors, two DuraClik-Ethernet Cables are needed. EVAL-ADBMS1818 Slave Battery Stack Monitors communicate between each other with normal Ethernet cables. If only one EVAL-ADBMS1818 Slave Battery Stack Monitor is used, there no requirement for a normal Ethernet cable. With each additional EVAL-ADBMS1818 Slave Battery Stack Monitor in the system, an additional Ethernet cable is required.     
 
 The following parts are needed to create the two required DuraClik-Ethernet cables.  
    
